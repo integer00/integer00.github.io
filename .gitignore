@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# RenderCV output (built in CI)
+cv/rendercv_output/
+public/cv.pdf
