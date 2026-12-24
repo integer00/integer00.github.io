@@ -1,0 +1,35 @@
+# Builds the CV from cv/Kirill_Dmitriev_CV.yaml on every change, so each
+# push or PR has a downloadable PDF, Markdown and HTML version as an artifact.
+name: Build CV
+
+on:
+  push:
+    paths: ['cv/**', '.github/workflows/cv.yml']
+  pull_request:
+    paths: ['cv/**', '.github/workflows/cv.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install RenderCV
+        run: pip install "rendercv[full]==2.8"
+      - name: Render CV
+        working-directory: cv
+        run: rendercv render Kirill_Dmitriev_CV.yaml
+      - name: Upload CV
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv
+          path: |
+            cv/rendercv_output/*.pdf
+            cv/rendercv_output/*.md
+            cv/rendercv_output/*.html

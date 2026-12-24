@@ -37,7 +37,7 @@ const Layout = () => {
                         </li>
                         <li className="flex justify-start space-x-2">
                             <FaRegFilePdf size={16} /> 
-                            <a href="https://linkedin.com/in/kidmitriev/" target="_blank">CV</a>
+                            <a href="/cv.pdf" target="_blank">CV</a>
                         </li>        
                     </ul>
 

@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+# Master CV. Edit this file, then render with:
+#   pip install "rendercv[full]==2.8"
+#   rendercv render cv/Kirill_Dmitriev_CV.yaml
+# CI builds the PDF on every push and publishes it with the site at /cv.pdf.
+cv:
+  name: Kirill Dmitriev
+  headline: DevOps / Site Reliability Engineer
+  location: Tbilisi, Georgia · Open to EU relocation (visa sponsorship required) or remote
+  email: kiryxa00@gmail.com
+  website: https://integer00.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: kidmitriev
+    - network: GitHub
+      username: integer00
+    - network: Telegram
+      username: kidmitriev
+  sections:
+    Summary:
+      - >-
+        DevOps and Site Reliability Engineer with 8 years in production operations, from bare-metal
+        system administration to SRE at Tinkoff Bank, one of Russia's largest digital banks, and
+        freelance infrastructure work since 2023. I automate everything I touch: configuration with
+        Ansible, infrastructure with Terraform, delivery with GitLab CI, and tooling in Python and Go.
+        I run observability end to end on Prometheus, Alertmanager and Grafana, with Elastic for logs,
+        and I am comfortable on call, troubleshooting distributed systems and writing postmortems.
+        I have migrated bare-metal services to Kubernetes and am now deepening hands-on work with
+        AWS/GCP and AI agents for operations.
+    Core skills:
+      - label: Configuration management
+        details: Ansible (roles, playbooks, Molecule testing), Chef
+      - label: Infrastructure as code
+        details: Terraform (tested with Kitchen-CI)
+      - label: CI/CD and source control
+        details: GitLab (CI/CD pipelines, runners, registry), Git
+      - label: Monitoring and alerting
+        details: Prometheus, Alertmanager, node_exporter, Grafana
+      - label: Logging and search
+        details: Elastic stack (ELK)
+      - label: Containers
+        details: Docker, Docker Compose, Kubernetes
+      - label: Networking and service discovery
+        details: Nginx, Consul
+      - label: Programming and scripting
+        details: Python, Go, Bash
+      - label: Linux and hardware
+        details: Linux administration, bare-metal servers, KVM virtualization
+      - label: Operations
+        details: SLOs, SLIs and error budgets, production readiness, on-call, incident response, root-cause analysis in distributed systems, postmortems
+      - label: Also working with
+        details: AWS and GCP, AI agents for operations and automation
+    Experience:
+      - company: Self-employed
+        position: Freelance DevOps / SRE Engineer
+        location: Remote
+        start_date: 2023-04
+        end_date: present
+        highlights:
+          - Design, build and run infrastructure for client projects on Linux, Docker and Nginx, provisioned with Terraform.
+          - Build GitLab CI/CD pipelines from commit to production deploy, using reusable templates across projects.
+          - Set up monitoring and alerting with Prometheus, Alertmanager, node_exporter and Grafana, plus centralized logging on the Elastic stack.
+          - Automate server provisioning and routine operations with Ansible, and write supporting tools in Go and Python.
+          - Advise clients on reliability, deployment practices and infrastructure cost.
+          - Exploring AWS/GCP and AI agents for operations automation in recent work.
+      - company: Tinkoff Bank
+        position: Site Reliability Engineer
+        location: Saint Petersburg (remote)
+        start_date: 2021-02
+        end_date: 2023-04
+        highlights:
+          - Defined SLOs, SLIs and error budgets for core services and used them to guide release and reliability decisions.
+          - 'Ran production-readiness reviews for new services before launch: monitoring, alerting, capacity and runbooks.'
+          - Ran and automated production infrastructure for a fleet of 500+ machines running business-critical banking services, managing configuration with Ansible and provisioning with Terraform, with Consul for service discovery across the nodes.
+          - Built Go and Python tools to automate routine operations, plus custom Prometheus exporters.
+          - 'Member of a team with full ownership of its stack: end-to-end responsibility from build and deployment to monitoring, on-call and postmortem analysis.'
+      - company: Tinkoff Bank
+        position: DevOps Engineer
+        location: Saint Petersburg, Russia
+        start_date: 2020-05
+        end_date: 2021-02
+        highlights:
+          - Embedded with the Travel team, owning CI/CD and the availability of the core travel API, and took a hands-on part in production deployments and releases of core services.
+          - Migrated 10+ core legacy services from bare metal to Kubernetes, containerizing workloads and moving their deployments to GitLab CI.
+          - Supported 3 product teams in a multi-team environment, coordinating releases, incidents and infrastructure changes with development, QA and platform teams.
+          - Maintained GitLab CI/CD pipelines and runners for all 3 teams, standardizing build and deploy templates and cutting average pipeline time by about 30%.
+          - Ensured SLAs for critical services with Prometheus, Alertmanager and Grafana dashboards of key metrics; tuned alert rules to cut alert noise by about 40%.
+          - Operated Nginx as reverse proxy and load balancer, wrote postmortems and joined on-call duty.
+      - company: T-Systems Russia
+        position: DevOps Engineer
+        location: Saint Petersburg, Russia
+        start_date: 2019-09
+        end_date: 2020-05
+        highlights:
+          - Delivered the STAX project and several proofs of concept, provisioning infrastructure on Google Cloud and Azure with Terraform.
+          - Wrote Kitchen-CI tests for infrastructure pipelines to verify that creating, changing and deleting cloud resources stayed idempotent.
+          - Automated routine work with Ansible playbooks, tested with Molecule.
+          - Containerized workloads with Docker for isolation and consistent environments.
+          - Advised development teams on infrastructure and delivery practices.
+      - company: PropellerAds
+        position: System Administrator
+        location: Saint Petersburg, Russia
+        start_date: 2018-09
+        end_date: 2019-06
+        highlights:
+          - Set up and configured new bare-metal servers for production, managed remotely through iDRAC.
+          - 'Maintained hardware: firmware updates and disk and PSU replacements with vendors.'
+          - Administered applications, including web servers and databases.
+          - Used KVM virtualization to make full use of CPU and memory capacity.
+          - Monitored mission-critical metrics and alerts, handled incidents, escalated major outages and took part in on-call.
+          - Automated common tasks with Bash, managed configuration with Chef and wrote postmortems.
+    Education:
+      - institution: Turan University
+        area: Radio Engineering, Electronics and Telecommunications
+        degree: BSc
+        location: Almaty, Kazakhstan
+        date: 2011 – 2014
+      - institution: Central Asian Technical Economic College
+        area: Diploma, Electronics Technician (computing systems and networks)
+        location: Almaty, Kazakhstan
+        date: 2007 – 2011
+    Languages:
+      - label: English
+        details: B2
+      - label: Russian
+        details: Native
+design:
+  theme: classic
+  page:
+    size: a4
+  header:
+    connections:
+      # Plain text links parse better in Indeed and other applicant tracking systems.
+      show_icons: false
+      display_urls_instead_of_usernames: true
+locale:
+  language: english
